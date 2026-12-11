@@ -1,0 +1,3 @@
+# runtime pins for genshin-impact-settings (ay9q-927531)
+rich
+# bepj-6795
