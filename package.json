@@ -1,0 +1,8 @@
+{
+  "name": "genshin-impact-settings",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "6zjq-e487"
+}
