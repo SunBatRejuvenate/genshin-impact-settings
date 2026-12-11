@@ -1,0 +1,16 @@
+{
+  "build": "ay9q-927531",
+  "stack": [
+    "ruby",
+    "python",
+    "rust",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 524,
+  "rev": "vpuv-92ed"
+}
