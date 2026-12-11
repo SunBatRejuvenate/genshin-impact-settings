@@ -1,0 +1,5 @@
+# genshin-impact-settings gems (build ay9q-927531)
+source "https://rubygems.org"
+
+gem "minitest"
+# tbby-2ec9
