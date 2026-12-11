@@ -1,0 +1,7 @@
+# ay9q-927531
+bin/
+vendor/
+*.exe
+__pycache__/
+.DS_Store
+# q3ch-af2e
